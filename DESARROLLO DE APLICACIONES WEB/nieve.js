@@ -1,7 +1,5 @@
 // Efecto de nieve para AL WORK
 (function () {
-  // No anima si el equipo tiene desactivadas las animaciones
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
   const CANTIDAD = 90;        // número de copos
   const VELOCIDAD = 1;        // 0.5 = lento, 2 = rápido
