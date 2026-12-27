@@ -47,7 +47,7 @@
   const copos = Array.from({ length: CANTIDAD }, () => ({
     x: Math.random() * canvas.width,
     y: Math.random() * canvas.height,
-    r: Math.random() * 10 + 7,
+    r: Math.random() * 6 + 4,
     v: Math.random() * 0.6 + 0.3,
     fase: Math.random() * Math.PI * 2,
     angulo: Math.random() * Math.PI * 2,
